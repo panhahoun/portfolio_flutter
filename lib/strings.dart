@@ -6,12 +6,12 @@ class Strings {
     'nav.projects': 'Projects',
     'nav.education': 'Education',
     'nav.contact': 'Contact',
-    'hero.eyebrow': 'Full-Stack Flutter Developer',
+    'hero.eyebrow': 'Flutter Developer · QA & Test Automation',
     'hero.hello': "Hello, I'm",
     'hero.name': 'Panha',
     'hero.typePrefix': "I'm a",
     'hero.intro':
-        'Passionate Flutter developer and recent graduate building bilingual, user-friendly mobile apps — with backend experience in FastAPI to ship features end-to-end.',
+        'Passionate Flutter developer and recent graduate building bilingual, user-friendly mobile apps — with FastAPI backend experience and hands-on QA: test plans, test cases, and API test automation.',
     'hero.btnWork': 'View My Work',
     'hero.btnContact': 'Contact Me',
     'stat.projects': 'Projects Built',
@@ -23,11 +23,11 @@ class Strings {
     'about.p2':
         'For my university thesis, I built KOMNIT, a complete bilingual (English/Khmer) library mobile app. At ANT Training Center, I worked on NextGen-Scholars — a full-stack scholarship platform where I led the development of the FastAPI/MongoDB backend and the Flutter Web admin panel. I am a self-driven developer who designs, builds, and integrates features independently.',
     'about.p3':
-        'I focus on clean UI design, robust app localization, secure authentication, and building reliable end-to-end functionality.',
+        'I focus on clean UI design, robust app localization, secure authentication, and reliable end-to-end functionality. I also practise QA — writing test plans, test cases, and automated API tests.',
     'info.location': 'Location',
     'info.locationVal': 'Phnom Penh, Cambodia',
     'info.focus': 'Focus',
-    'info.focusVal': 'Flutter · FastAPI · Full-Stack',
+    'info.focusVal': 'Flutter · FastAPI · QA Testing',
     'info.education': 'Education',
     'info.educationVal': 'RULE (2026) · ANT Flutter Program',
     'info.email': 'Email',
@@ -37,6 +37,7 @@ class Strings {
     'skills.g2': 'Programming Languages',
     'skills.g3': 'Data & APIs',
     'skills.g4': 'Tools & Platforms',
+    'skills.g5': 'Testing & QA',
     'projects.title': "Things I've Built",
     'p1.name': 'KOMNIT — Library Management App',
     'p1.tagline': 'Thesis project · Flutter mobile app',
@@ -82,6 +83,15 @@ class Strings {
         'Server-backed cart, wishlist, orders with a full status lifecycle, saved addresses, and payment methods (cash on delivery; KHQR-ready).',
     'p9.b3':
         'FastAPI + SQLAlchemy backend with Alembic migrations and JWT auth, deployed live on free cloud hosting (Render + Neon).',
+    'p10.name': 'QA Testing & Test Automation Portfolio',
+    'p10.tagline': 'Self-built · Manual + API + Automation',
+    'p10.role': 'QA Author',
+    'p10.b1':
+        'Wrote a test plan, 30 test cases (functional, negative, regression, localization), and 5 reproducible bug reports for a Flutter + FastAPI product.',
+    'p10.b2':
+        'Built an automated API smoke suite in Python (pytest + requests) covering health, auth, unauthorized access, pagination, and 404 handling — safe to run in CI.',
+    'p10.b3':
+        'Created a Postman collection with assertion scripts and a reusable release/regression checklist.',
     'p4.name': 'Bank Account Management',
     'p4.tagline': 'Individual exam · C# WinForms desktop app',
     'p4.role': 'Solo Developer',
@@ -118,9 +128,9 @@ class Strings {
     'edu.t3': 'Flutter Certification — ANT, 2026',
     'contact.title': "Let's Build Something Together",
     'contact.desc':
-        'I am currently open to Flutter Developer roles in Cambodia. If you have an opportunity or a project to discuss, feel free to reach out!',
+        'I am open to Flutter Developer and QA / Test Automation roles in Cambodia. If you have an opportunity or a project to discuss, feel free to reach out!',
     'footer.text':
-        '© 2026 Houn Panha · Designed & Developed with Flutter · Flutter Developer',
+        '© 2026 Houn Panha · Designed & Developed with Flutter · Flutter Developer & QA',
   };
 
   static const Map<String, String> kh = {
@@ -130,12 +140,12 @@ class Strings {
     'nav.projects': 'គម្រោង',
     'nav.education': 'ការអប់រំ',
     'nav.contact': 'ទំនាក់ទំនង',
-    'hero.eyebrow': 'អ្នកអភិវឌ្ឍន៍ Flutter Full-Stack',
+    'hero.eyebrow': 'អ្នកអភិវឌ្ឍន៍ Flutter · QA និង Test Automation',
     'hero.hello': 'សួស្តី! ខ្ញុំឈ្មោះ',
     'hero.name': 'ហួន បញ្ញា',
     'hero.typePrefix': 'ខ្ញុំជា',
     'hero.intro':
-        'អ្នកអភិវឌ្ឍន៍ Flutter ដែលមានបំណងប្រាថ្នាខ្ពស់ និងទើបបញ្ចប់ការសិក្សា។ ខ្ញុំមានជំនាញក្នុងការបង្កើតកម្មវិធីទូរស័ព្ទពីរភាសា ដែលងាយស្រួលប្រើប្រាស់ អមដោយបទពិសោធន៍ក្នុងការអភិវឌ្ឍ Backend ជាមួយ FastAPI ដើម្បីបង្កើតប្រព័ន្ធដំណើរការពេញលេញ។',
+        'អ្នកអភិវឌ្ឍន៍ Flutter ដែលមានបំណងប្រាថ្នាខ្ពស់ និងទើបបញ្ចប់ការសិក្សា។ ខ្ញុំមានជំនាញក្នុងការបង្កើតកម្មវិធីទូរស័ព្ទពីរភាសា ដែលងាយស្រួលប្រើប្រាស់ អមដោយបទពិសោធន៍ក្នុងការអភិវឌ្ឍ Backend ជាមួយ FastAPI ដើម្បីបង្កើតប្រព័ន្ធដំណើរការពេញលេញ។ ខ្ញុំក៏មានជំនាញ QA ជាក់ស្តែង៖ ផែនការតេស្ត ករណីតេស្ត និងស្វ័យប្រវត្តិកម្មតេស្ត API។',
     'hero.btnWork': 'មើលសមិទ្ធផល',
     'hero.btnContact': 'ទាក់ទងខ្ញុំ',
     'stat.projects': 'គម្រោងបានបញ្ចប់',
@@ -147,11 +157,11 @@ class Strings {
     'about.p2':
         'សម្រាប់សារណាបញ្ចប់ការសិក្សា ខ្ញុំបានអភិវឌ្ឍកម្មវិធីទូរស័ព្ទ KOMNIT ដែលជាប្រព័ន្ធគ្រប់គ្រងបណ្ណាល័យពីរភាសា (អង់គ្លេស/ខ្មែរ) ពេញលេញ។ នៅមជ្ឈមណ្ឌល ANT ខ្ញុំបានចូលរួមក្នុងគម្រោង NextGen-Scholars (វេទិកាអាហារូបករណ៍ Full-Stack) ដោយទទួលបន្ទុកអភិវឌ្ឍ Backend (FastAPI/MongoDB) និងប្រព័ន្ធគ្រប់គ្រង Flutter Web Admin។ ខ្ញុំក៏បានសិក្សាស្រាវជ្រាវបន្ថែមដោយខ្លួនឯងលើការងារ Full-Stack — គ្រប់មុខងារដែលបានបង្ហាញនៅទីនេះ គឺរចនា សរសេរកូដ និងភ្ជាប់ប្រព័ន្ធដោយខ្លួនឯង។',
     'about.p3':
-        'ខ្ញុំផ្តោតសំខាន់លើ UI ស្អាតផ្ចិតផ្ចង់ ការគាំទ្រច្រើនភាសា (Localization) ប្រព័ន្ធសុវត្ថិភាព ការផ្ទៀងផ្ទាត់ និងការបង្កើតមុខងារកម្មវិធីដែលដំណើរការបានយ៉ាងរលូន និងមានប្រសិទ្ធភាព។',
+        'ខ្ញុំផ្តោតសំខាន់លើ UI ស្អាតផ្ចិតផ្ចង់ ការគាំទ្រច្រើនភាសា (Localization) ប្រព័ន្ធសុវត្ថិភាព ការផ្ទៀងផ្ទាត់ និងការបង្កើតមុខងារកម្មវិធីដែលដំណើរការបានយ៉ាងរលូន និងមានប្រសិទ្ធភាព។ ខ្ញុំក៏អនុវត្ត QA ផងដែរ — ការសរសេរផែនការតេស្ត ករណីតេស្ត និងស្វ័យប្រវត្តិកម្មតេស្ត API។',
     'info.location': 'ទីតាំង',
     'info.locationVal': 'រាជធានីភ្នំពេញ, កម្ពុជា',
     'info.focus': 'ជំនាញចម្បង',
-    'info.focusVal': 'Flutter · FastAPI · Full-Stack',
+    'info.focusVal': 'Flutter · FastAPI · QA Testing',
     'info.education': 'ការអប់រំ',
     'info.educationVal': 'RULE (២០២៦) · កម្មវិធី Flutter នៅ ANT',
     'info.email': 'អ៊ីមែល',
@@ -161,6 +171,7 @@ class Strings {
     'skills.g2': 'ភាសាសរសេរកម្មវិធី (Programming Languages)',
     'skills.g3': 'ទិន្នន័យ និង APIs (Data & APIs)',
     'skills.g4': 'ឧបករណ៍ និងប្រព័ន្ធ (Tools & Platforms)',
+    'skills.g5': 'ការធ្វើតេស្ត និងគុណភាព (Testing & QA)',
     'projects.title': 'ស្នាដៃ និងគម្រោង',
     'p1.name': 'KOMNIT — កម្មវិធីគ្រប់គ្រងបណ្ណាល័យ',
     'p1.tagline': 'គម្រោងសារណាបញ្ចប់ការសិក្សា · កម្មវិធីទូរស័ព្ទ Flutter',
@@ -206,6 +217,15 @@ class Strings {
         'រទេះទិញទំនិញ, Wishlist, ការបញ្ជាទិញជាមួយលំហូរស្ថានភាពពេញលេញ, អាសយដ្ឋានដឹកជញ្ជូន & វិធីបង់ប្រាក់ (បង់ប្រាក់ពេលទទួលទំនិញ; ត្រៀម KHQR)។',
     'p9.b3':
         'Backend FastAPI + SQLAlchemy ជាមួយ Alembic Migrations និង JWT Auth ដំណើរការផ្ទាល់លើ Free Hosting (Render + Neon)។',
+    'p10.name': 'ផលប័ត្រតេស្ត QA និងស្វ័យប្រវត្តិកម្មតេស្ត',
+    'p10.tagline': 'បង្កើតដោយខ្លួនឯង · Manual + API + Automation',
+    'p10.role': 'អ្នកនិពន្ធតេស្ត QA',
+    'p10.b1':
+        'បានសរសេរផែនការតេស្ត (test plan), ករណីតេស្តចំនួន ៣០ (functional, negative, regression, localization) និងរបាយការណ៍កំហុសចំនួន ៥ សម្រាប់ផលិតផល Flutter + FastAPI។',
+    'p10.b2':
+        'បានបង្កើតសំណុំតេស្ត API ស្វ័យប្រវត្តិដោយ Python (pytest + requests) គ្របដណ្តប់ health, auth, ការចូលប្រើដោយគ្មានសិទ្ធិ, pagination និង 404។',
+    'p10.b3':
+        'បានបង្កើត Postman collection ជាមួយ assertion scripts និង checklist សម្រាប់ regression/release។',
     'p4.name': 'កម្មវិធីគ្រប់គ្រងគណនីធនាគារ',
     'p4.tagline': 'ប្រឡងបុគ្គល · កម្មវិធី Desktop C# WinForms',
     'p4.role': 'អ្នកអភិវឌ្ឍន៍ទោល (Solo)',
@@ -242,19 +262,21 @@ class Strings {
     'edu.t3': 'វិញ្ញាបនបត្របញ្ចប់ការសិក្សា Flutter — ANT (២០២៦)',
     'contact.title': 'កិច្ចសហប្រតិបត្តិការ',
     'contact.desc':
-        'ខ្ញុំកំពុងស្វែងរកឱកាសការងារជា Flutter Developer នៅក្នុងប្រទេសកម្ពុជា។ ប្រសិនបើអ្នកមានគម្រោង ឱកាសការងារ ឬចង់ពិភាក្សាផ្លាស់ប្តូរយោបល់ សូមទាក់ទងមកខ្ញុំ។',
+        'ខ្ញុំកំពុងស្វែងរកឱកាសការងារជា Flutter Developer និង QA / Test Automation នៅក្នុងប្រទេសកម្ពុជា។ ប្រសិនបើអ្នកមានគម្រោង ឱកាសការងារ ឬចង់ពិភាក្សាផ្លាស់ប្តូរយោបល់ សូមទាក់ទងមកខ្ញុំ។',
     'footer.text':
-        '© ២០២៦ ហួន បញ្ញា · រចនា និងអភិវឌ្ឍន៍ដោយ Flutter · អ្នកអភិវឌ្ឍន៍ Flutter',
+        '© ២០២៦ ហួន បញ្ញា · រចនា និងអភិវឌ្ឍន៍ដោយ Flutter · Flutter Developer និង QA',
   };
 
   static const List<String> typingEn = [
     'Flutter Developer',
+    'QA Automation Engineer',
     'Mobile App Developer',
     'Full-Stack Developer',
   ];
 
   static const List<String> typingKh = [
     'អ្នកអភិវឌ្ឍន៍ Flutter',
+    'វិស្វករ QA Automation',
     'អ្នកអភិវឌ្ឍន៍ Mobile App',
     'អ្នកអភិវឌ្ឍន៍ Full-Stack',
   ];

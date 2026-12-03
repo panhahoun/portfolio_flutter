@@ -30,7 +30,10 @@ void main() {
     expect(find.textContaining('សួស្តី!'), findsOneWidget,
         reason: 'hero greeting must be Khmer after toggle');
     expect(find.textContaining('ហួន បញ្ញា'), findsOneWidget);
-    expect(find.text('អ្នកអភិវឌ្ឍន៍ FLUTTER FULL-STACK'), findsOneWidget);
+    expect(
+      find.text('អ្នកអភិវឌ្ឍន៍ FLUTTER · QA និង TEST AUTOMATION'),
+      findsOneWidget,
+    );
 
     await tester.tap(find.text('EN'));
     await tester.pump(const Duration(milliseconds: 300));

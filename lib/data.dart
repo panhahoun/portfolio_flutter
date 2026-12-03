@@ -54,6 +54,16 @@ const List<SkillGroup> kSkillGroups = [
     ChipItem([Seg('Android Studio')]),
     ChipItem([Seg('VS Code')]),
   ]),
+  SkillGroup('skills.g5', [
+    ChipItem([Seg('Manual Testing', bold: true)]),
+    ChipItem([Seg('Test Case Design')]),
+    ChipItem([Seg('Regression Testing')]),
+    ChipItem([Seg('API Testing · Postman')]),
+    ChipItem([Seg('Flutter Unit / Widget Tests')]),
+    ChipItem([Seg('Python · pytest')]),
+    ChipItem([Seg('Bug Reporting')]),
+    ChipItem([Seg('Android / iOS Testing')]),
+  ]),
 ];
 
 class Project {
@@ -74,6 +84,7 @@ class Project {
 }
 
 const _gh = 'https://github.com/panhahoun';
+const _qa = 'https://github.com/panhahoun/portfolio_flutter/tree/main/qa';
 
 const List<Project> kProjects = [
   Project(
@@ -124,6 +135,21 @@ const List<Project> kProjects = [
     bodyKeys: ['p9.b1', 'p9.b2', 'p9.b3'],
     tags: ['Flutter', 'GetX', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'JWT'],
     link: _gh,
+  ),
+  Project(
+    titleKey: 'p10.name',
+    taglineKey: 'p10.tagline',
+    roleKey: 'p10.role',
+    bodyKeys: ['p10.b1', 'p10.b2', 'p10.b3'],
+    tags: [
+      'Manual Testing',
+      'Test Cases',
+      'pytest',
+      'Postman',
+      'API Testing',
+      'Bug Reporting',
+    ],
+    link: _qa,
   ),
   Project(
     titleKey: 'p4.name',
