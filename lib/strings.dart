@@ -269,14 +269,14 @@ class Strings {
 
   static const List<String> typingEn = [
     'Flutter Developer',
-    'QA Automation Engineer',
+    'QA / Test Automation (Junior)',
     'Mobile App Developer',
     'Full-Stack Developer',
   ];
 
   static const List<String> typingKh = [
     'អ្នកអភិវឌ្ឍន៍ Flutter',
-    'វិស្វករ QA Automation',
+    'QA និង Test Automation (Junior)',
     'អ្នកអភិវឌ្ឍន៍ Mobile App',
     'អ្នកអភិវឌ្ឍន៍ Full-Stack',
   ];
