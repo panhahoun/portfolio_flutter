@@ -1,11 +1,11 @@
 {
-    "name": "Houn Panha — Flutter Developer",
-    "short_name": "Panha",
+    "name": "Houn Panha — Software Developer & Informatics Economics Graduate",
+    "short_name": "Houn Panha",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#1E90FF",
-    "theme_color": "#1E90FF",
-    "description": "Houn Panha — Flutter Developer. Portfolio of mobile and full-stack projects.",
+    "background_color": "#F7F8FA",
+    "theme_color": "#2F5D8A",
+    "description": "Portfolio of Houn Panha — Informatics Economics graduate and software developer.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

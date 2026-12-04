@@ -22,43 +22,34 @@ class HomeSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    final bubble = kAccent.withValues(alpha: isDark ? 0.14 : 0.10);
-
-    return Stack(
-      clipBehavior: Clip.none,
-      children: [
-        Positioned.fill(child: FloatingOrbs(color: bubble)),
-        LayoutBuilder(
-          builder: (context, constraints) {
-            final width = constraints.maxWidth;
-            final isDesktop = constraints.maxWidth > 995;
-            final padH = (width * 0.09).clamp(24.0, 140.0);
-            return ConstrainedBox(
-              constraints: BoxConstraints(
-                minHeight: MediaQuery.sizeOf(context).height,
-              ),
-              child: Padding(
-                padding: EdgeInsets.fromLTRB(
-                  padH,
-                  isDesktop ? 150 : 180,
-                  padH,
-                  60,
-                ),
-                child: isDesktop
-                    ? _DesktopLayout(
-                        onViewWork: onViewWork,
-                        onContactMe: onContactMe,
-                      )
-                    : _MobileLayout(
-                        onViewWork: onViewWork,
-                        onContactMe: onContactMe,
-                      ),
-              ),
-            );
-          },
-        ),
-      ],
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final width = constraints.maxWidth;
+        final isDesktop = constraints.maxWidth > 995;
+        final padH = (width * 0.09).clamp(24.0, 140.0);
+        return ConstrainedBox(
+          constraints: BoxConstraints(
+            minHeight: MediaQuery.sizeOf(context).height,
+          ),
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(
+              padH,
+              isDesktop ? 150 : 180,
+              padH,
+              60,
+            ),
+            child: isDesktop
+                ? _DesktopLayout(
+                    onViewWork: onViewWork,
+                    onContactMe: onContactMe,
+                  )
+                : _MobileLayout(
+                    onViewWork: onViewWork,
+                    onContactMe: onContactMe,
+                  ),
+          ),
+        );
+      },
     );
   }
 }
@@ -102,10 +93,7 @@ class _HeroText extends StatelessWidget {
                   size: nameSize,
                   weight: FontWeight.w700,
                   height: 1.25,
-                ).copyWith(
-                  color: kAccent,
-                  shadows: [Shadow(color: kAccentGlow(), blurRadius: 18)],
-                ),
+                ).copyWith(color: kAccent),
               ),
             ]),
           ),
@@ -273,8 +261,8 @@ class _DesktopLayout extends StatelessWidget {
             ],
           ),
         ),
-        const SizedBox(width: 112),
-        const _Portrait(size: 300),
+        const SizedBox(width: 72),
+        const _Portrait(size: 280),
       ],
     );
   }
@@ -329,53 +317,38 @@ class _Portrait extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final glow = kAccentGlow();
-    const fallback = 'assets/images/portrait_fallback.png';
-    const photo = 'assets/images/IMG_4435.PNG';
+    final colors = context.colors;
+    const photo = 'assets/images/portrait_panha.jpg';
 
     return RevealOnScroll(
       child: SizedBox(
-        width: size + 26,
-        height: size * 4 / 3 + 26,
-        child: Stack(
-          children: [
-            Positioned.fill(
-              child: SpinningDashedRing(
-                color: kAccent.withValues(alpha: 0.7),
-                borderWidth: size + 26,
+        width: size,
+        height: size * 5 / 4,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(24),
+            border: Border.all(color: colors.cardBorder, width: 1.5),
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withValues(alpha: 0.10),
+                blurRadius: 28,
+                offset: const Offset(0, 14),
               ),
-            ),
-            Positioned(
-              left: 13,
-              top: 13,
-              right: 13,
-              bottom: 13,
-              child: SizedBox(
-                width: size,
-                height: size * 4 / 3,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    boxShadow: [BoxShadow(color: glow, blurRadius: 40)],
-                    shape: BoxShape.circle,
-                  ),
-                  child: CustomPaint(
-                    painter: const EllipseGlowBorderPainter(color: kAccent),
-                    child: ClipPath(
-                      clipper: EllipseClipper(),
-                      child: Image.asset(
-                        photo,
-                        fit: BoxFit.cover,
-                        errorBuilder: (context, error, stack) => Image.asset(
-                          fallback,
-                          fit: BoxFit.cover,
-                        ),
-                      ),
-                    ),
-                  ),
+            ],
+          ),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(22.5),
+            child: Image.asset(
+              photo,
+              fit: BoxFit.cover,
+              errorBuilder: (context, error, stack) => ColoredBox(
+                color: colors.bg,
+                child: const Center(
+                  child: Icon(Icons.person, size: 64, color: kAccent),
                 ),
               ),
             ),
-          ],
+          ),
         ),
       ),
     );

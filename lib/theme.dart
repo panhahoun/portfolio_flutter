@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-const Color kAccent = Color(0xFF1E90FF);
-const Color kAccentStrong = Color(0xFF0b74d5);
-const Color kAccentLight = Color(0xFF4DA6FF);
+const Color kAccent = Color(0xFF2F5D8A);
+const Color kAccentStrong = Color(0xFF1B3A5B);
+const Color kAccentLight = Color(0xFF6D9CC4);
 
-Color kAccentGlow() => kAccent.withValues(alpha: 0.35);
+Color kAccentGlow() => kAccent.withValues(alpha: 0.28);
 
-const Color kLightBg = Color(0xFFF6F8FB);
+const Color kLightBg = Color(0xFFF7F8FA);
 const Color kLightSurface = Color(0xFFFFFFFF);
-const Color kLightText = Color(0xFF0F172A);
-const Color kLightMuted = Color(0xFF5B6B7C);
-const Color kLightFooter = Color(0xFF0A0D14);
+const Color kLightText = Color(0xFF0E1A2B);
+const Color kLightMuted = Color(0xFF55657A);
+const Color kLightFooter = Color(0xFF0B1524);
 
-const Color kDarkBg = Color(0xFF05070C);
-const Color kDarkSurface = Color(0xFF0D1420);
-const Color kDarkText = Color(0xFFF0F4F9);
-const Color kDarkMuted = Color(0xFF8FA1B5);
-const Color kDarkFooter = Color(0xFF030408);
+const Color kDarkBg = Color(0xFF070C14);
+const Color kDarkSurface = Color(0xFF101A29);
+const Color kDarkText = Color(0xFFEAF0F7);
+const Color kDarkMuted = Color(0xFF93A4B8);
+const Color kDarkFooter = Color(0xFF04070C);
 
 class PortfolioColors {
   PortfolioColors._({
@@ -68,7 +68,7 @@ extension PortfolioColorsX on BuildContext {
   }
 }
 
-const Color kContactGradientEnd = Color(0xFF4DA6FF);
+const Color kContactGradientEnd = Color(0xFF3C6E9E);
 
 LinearGradient contactGradient() => const LinearGradient(
       begin: Alignment.topLeft,

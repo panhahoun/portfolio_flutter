@@ -16,54 +16,58 @@ class SkillGroup {
   final List<ChipItem> items;
 }
 
-const List<SkillGroup> kSkillGroups = [
-  SkillGroup('skills.g1', [
-    ChipItem([Seg('Flutter', bold: true)]),
-    ChipItem([Seg('GetX')]),
-    ChipItem([Seg('Dio')]),
-    ChipItem([Seg('Firebase FCM')]),
-    ChipItem([Seg('WebSocket')]),
-    ChipItem([Seg('Geolocator')]),
-    ChipItem([Seg('FastAPI')]),
-    ChipItem([Seg('SQLAlchemy')]),
-    ChipItem([Seg('Pydantic')]),
-  ]),
-  SkillGroup('skills.g2', [
+const List<SkillGroup> kTechnicalSkillGroups = [
+  SkillGroup('skills.gProgramming', [
     ChipItem([Seg('Dart', bold: true)]),
-    ChipItem([Seg('Python', bold: true)]),
+    ChipItem([Seg('Flutter', bold: true)]),
+    ChipItem([Seg('Python')]),
+    ChipItem([Seg('FastAPI')]),
+    ChipItem([Seg('Java')]),
     ChipItem([Seg('JavaScript')]),
-    ChipItem([Seg('HTML · CSS · PHP')], off: true),
-    ChipItem([Seg('C# · C++ · Java · SQL')], off: true),
+    ChipItem([Seg('HTML')]),
+    ChipItem([Seg('CSS')]),
   ]),
-  SkillGroup('skills.g3', [
-    ChipItem([Seg('MongoDB', bold: true)]),
-    ChipItem([Seg('SQLite')]),
+  SkillGroup('skills.gDatabase', [
     ChipItem([Seg('PostgreSQL')]),
+    ChipItem([Seg('MySQL')]),
+    ChipItem([Seg('SQL')]),
     ChipItem([Seg('REST API')]),
-    ChipItem([Seg('JWT / OTP Auth')]),
-    ChipItem([Seg('Social Login')]),
-    ChipItem([Seg('Gemini AI')]),
-    ChipItem([Seg('Cloudinary')]),
+    ChipItem([Seg('JWT Authentication')]),
+    ChipItem([Seg('SQLAlchemy')]),
+    ChipItem([Seg('Database Design')]),
   ]),
-  SkillGroup('skills.g4', [
-    ChipItem([Seg('Git'), Seg(' / '), Seg('GitHub', bold: true)]),
+  SkillGroup('skills.gTools', [
+    ChipItem([Seg('Git'), Seg(' & '), Seg('GitHub', bold: true)]),
     ChipItem([Seg('Postman')]),
-    ChipItem([Seg('Docker')]),
-    ChipItem([Seg('Render')]),
-    ChipItem([Seg('Firebase Console')]),
-    ChipItem([Seg('Android Studio')]),
     ChipItem([Seg('VS Code')]),
+    ChipItem([Seg('Android Studio')]),
+    ChipItem([Seg('Figma')]),
   ]),
-  SkillGroup('skills.g5', [
-    ChipItem([Seg('Manual Testing', bold: true)]),
+  SkillGroup('skills.gTesting', [
+    ChipItem([Seg('Manual Testing')]),
     ChipItem([Seg('Test Case Design')]),
-    ChipItem([Seg('Regression Testing')]),
-    ChipItem([Seg('API Testing · Postman')]),
+    ChipItem([Seg('API Testing (Postman)')]),
     ChipItem([Seg('Flutter Unit / Widget Tests')]),
-    ChipItem([Seg('Python · pytest')]),
+    ChipItem([Seg('pytest')]),
     ChipItem([Seg('Bug Reporting')]),
-    ChipItem([Seg('Android / iOS Testing')]),
   ]),
+];
+
+class BusinessArea {
+  const BusinessArea(this.titleKey, this.descKey);
+  final String titleKey;
+  final String descKey;
+}
+
+const List<BusinessArea> kBusinessAreas = [
+  BusinessArea('biz.econ.title', 'biz.econ.desc'),
+  BusinessArea('biz.acc.title', 'biz.acc.desc'),
+  BusinessArea('biz.fin.title', 'biz.fin.desc'),
+  BusinessArea('biz.stats.title', 'biz.stats.desc'),
+  BusinessArea('biz.mgmt.title', 'biz.mgmt.desc'),
+  BusinessArea('biz.mkt.title', 'biz.mkt.desc'),
+  BusinessArea('biz.ecom.title', 'biz.ecom.desc'),
+  BusinessArea('biz.research.title', 'biz.research.desc'),
 ];
 
 class Project {
@@ -73,114 +77,91 @@ class Project {
     required this.roleKey,
     required this.bodyKeys,
     required this.tags,
-    required this.link,
+    this.link,
+    this.statusKey,
   });
   final String titleKey;
   final String taglineKey;
   final String roleKey;
   final List<String> bodyKeys;
   final List<String> tags;
-  final String link;
+  final String? link;
+  final String? statusKey;
 }
 
 const _gh = 'https://github.com/panhahoun';
-const _qa = 'https://github.com/panhahoun/portfolio_flutter/tree/main/qa';
 
 const List<Project> kProjects = [
   Project(
-    titleKey: 'p1.name',
-    taglineKey: 'p1.tagline',
-    roleKey: 'p1.role',
-    bodyKeys: ['p1.b1', 'p1.b2', 'p1.b3'],
-    tags: ['Flutter', 'GetX', 'Dio', 'Firebase FCM', 'Geolocator', 'i18n'],
+    titleKey: 'proj.komnit.name',
+    taglineKey: 'proj.komnit.tagline',
+    roleKey: 'proj.komnit.role',
+    bodyKeys: ['proj.komnit.b1', 'proj.komnit.b2', 'proj.komnit.b3'],
+    tags: ['Flutter', 'Next.js', 'Tailwind CSS', 'MySQL', 'REST API', 'JWT'],
     link: _gh,
   ),
   Project(
-    titleKey: 'p2.name',
-    taglineKey: 'p2.tagline',
-    roleKey: 'p2.role',
-    bodyKeys: ['p2.b1', 'p2.b2', 'p2.b3'],
-    tags: [
-      'FastAPI',
-      'MongoDB',
-      'JWT',
-      'OTP',
-      'WebSocket',
-      'Gemini AI',
-      'Flutter Web',
-      'Render',
-    ],
+    titleKey: 'proj.fashion.name',
+    taglineKey: 'proj.fashion.tagline',
+    roleKey: 'proj.fashion.role',
+    bodyKeys: ['proj.fashion.b1', 'proj.fashion.b2', 'proj.fashion.b3'],
+    tags: ['Flutter', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'JWT'],
     link: _gh,
   ),
   Project(
-    titleKey: 'p3.name',
-    taglineKey: 'p3.tagline',
-    roleKey: 'p3.role',
-    bodyKeys: ['p3.b1', 'p3.b2', 'p3.b3'],
+    titleKey: 'proj.sombot.name',
+    taglineKey: 'proj.sombot.tagline',
+    roleKey: 'proj.sombot.role',
+    bodyKeys: ['proj.sombot.b1', 'proj.sombot.b2', 'proj.sombot.b3'],
+    tags: ['Flutter', 'Flutter Web', 'FastAPI', 'PostgreSQL'],
+    statusKey: 'status.inDevelopment',
+  ),
+  Project(
+    titleKey: 'proj.nextgen.name',
+    taglineKey: 'proj.nextgen.tagline',
+    roleKey: 'proj.nextgen.role',
+    bodyKeys: ['proj.nextgen.b1', 'proj.nextgen.b2', 'proj.nextgen.b3'],
+    tags: ['FastAPI', 'MongoDB', 'JWT', 'WebSocket', 'Flutter Web'],
+    link: _gh,
+  ),
+  Project(
+    titleKey: 'proj.lms.name',
+    taglineKey: 'proj.lms.tagline',
+    roleKey: 'proj.lms.role',
+    bodyKeys: ['proj.lms.b1', 'proj.lms.b2', 'proj.lms.b3'],
     tags: ['Flutter', 'FastAPI', 'SQLite', 'JWT', 'Chart.js'],
     link: _gh,
   ),
   Project(
-    titleKey: 'p8.name',
-    taglineKey: 'p8.tagline',
-    roleKey: 'p8.role',
-    bodyKeys: ['p8.b1', 'p8.b2', 'p8.b3'],
-    tags: ['Flutter', 'GetX', 'FastAPI', 'Dio', 'JWT', 'i18n'],
-    link: _gh,
-  ),
-  Project(
-    titleKey: 'p9.name',
-    taglineKey: 'p9.tagline',
-    roleKey: 'p9.role',
-    bodyKeys: ['p9.b1', 'p9.b2', 'p9.b3'],
-    tags: ['Flutter', 'GetX', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'JWT'],
-    link: _gh,
-  ),
-  Project(
-    titleKey: 'p10.name',
-    taglineKey: 'p10.tagline',
-    roleKey: 'p10.role',
-    bodyKeys: ['p10.b1', 'p10.b2', 'p10.b3'],
-    tags: [
-      'Manual Testing',
-      'Test Cases',
-      'pytest',
-      'Postman',
-      'API Testing',
-      'Bug Reporting',
-    ],
-    link: _qa,
-  ),
-  Project(
-    titleKey: 'p4.name',
-    taglineKey: 'p4.tagline',
-    roleKey: 'p4.role',
-    bodyKeys: ['p4.b1', 'p4.b2', 'p4.b3'],
+    titleKey: 'proj.bank.name',
+    taglineKey: 'proj.bank.tagline',
+    roleKey: 'proj.bank.role',
+    bodyKeys: ['proj.bank.b1', 'proj.bank.b2', 'proj.bank.b3'],
     tags: ['C#', 'WinForms', 'OOP', 'LINQ', '.NET 4.8'],
     link: _gh,
   ),
   Project(
-    titleKey: 'p5.name',
-    taglineKey: 'p5.tagline',
-    roleKey: 'p5.role',
-    bodyKeys: ['p5.b1', 'p5.b2'],
-    tags: ['HTML', 'CSS', 'JavaScript', 'i18n'],
+    titleKey: 'proj.portfolio.name',
+    taglineKey: 'proj.portfolio.tagline',
+    roleKey: 'proj.portfolio.role',
+    bodyKeys: ['proj.portfolio.b1', 'proj.portfolio.b2'],
+    tags: ['Flutter', 'Flutter Web', 'GetX', 'i18n'],
     link: _gh,
   ),
   Project(
-    titleKey: 'p6.name',
-    taglineKey: 'p6.tagline',
-    roleKey: 'p6.role',
-    bodyKeys: ['p6.b1', 'p6.b2'],
-    tags: ['Java', 'Python', 'C#', 'JavaScript'],
-    link: _gh,
-  ),
-  Project(
-    titleKey: 'p7.name',
-    taglineKey: 'p7.tagline',
-    roleKey: 'p7.role',
-    bodyKeys: ['p7.b1', 'p7.b2'],
+    titleKey: 'proj.jewelry.name',
+    taglineKey: 'proj.jewelry.tagline',
+    roleKey: 'proj.jewelry.role',
+    bodyKeys: ['proj.jewelry.b1', 'proj.jewelry.b2'],
     tags: ['C++', 'OOP', 'Binary Storage'],
+    link: _gh,
+  ),
+  Project(
+    titleKey: 'proj.basics.name',
+    taglineKey: 'proj.basics.tagline',
+    roleKey: 'proj.basics.role',
+    bodyKeys: ['proj.basics.b1', 'proj.basics.b2'],
+    tags: ['Java', 'Python', 'C#', 'JavaScript'],
     link: _gh,
   ),
 ];
@@ -214,3 +195,88 @@ const List<EduItem> kEduItems = [
 ];
 
 const List<String> kEduTags = ['edu.t1', 'edu.t2', 'edu.t3'];
+
+class CourseYear {
+  const CourseYear(this.labelKey, this.courses);
+  final String labelKey;
+  final List<String> courses;
+}
+
+const List<CourseYear> kCourseYears = [
+  CourseYear('academic.year1', [
+    'General Culture',
+    'Mathematics',
+    'Multimedia and Design',
+    'Microsoft Office',
+    'English',
+    'Political Economics',
+    'Statistics',
+    'C/C++ Programming',
+  ]),
+  CourseYear('academic.year2', [
+    'Principles of Management',
+    'Financial Accounting 1 & 2',
+    'Fundamentals of Computer Systems',
+    'Mathematics for Computer',
+    'Database Design and Microsoft Access',
+    'Data Communications and Network',
+    'Java Programming 1',
+    'Advanced Database Project in Access',
+    'Microeconomics',
+  ]),
+  CourseYear('academic.year3', [
+    'Macroeconomics',
+    'Computerized Accounting',
+    'Java Programming 2',
+    'Microsoft SQL Server',
+    'Web Programming 1 & 2',
+    'Windows System Administration',
+    'Principles of Marketing',
+    'Human Resource Management',
+    'Corporate Finance',
+  ]),
+  CourseYear('academic.year4', [
+    'Principles of Taxation',
+    'Fundamentals of Investment',
+    '.NET Programming 1 & 2',
+    'Mobile Programming 1 & 2',
+    'E-Commerce',
+    'Data Analysis with Applications',
+    'Cambodia Securities Market',
+    'Research Methodology',
+    'Internship',
+  ]),
+];
+
+class CaseStudy {
+  const CaseStudy(this.titleKey, this.descKey, this.statusKey);
+  final String titleKey;
+  final String descKey;
+  final String statusKey;
+}
+
+const List<CaseStudy> kCaseStudies = [
+  CaseStudy('case.fin.title', 'case.fin.desc', 'case.status'),
+  CaseStudy('case.biz.title', 'case.biz.desc', 'case.status'),
+  CaseStudy('case.ecom.title', 'case.ecom.desc', 'case.status'),
+];
+
+class Certification {
+  const Certification(this.titleKey, this.issuerKey, this.noteKey);
+  final String titleKey;
+  final String issuerKey;
+  final String noteKey;
+}
+
+const List<Certification> kCertifications = [
+  Certification(
+    'cert.flutter.title',
+    'cert.flutter.issuer',
+    'cert.flutter.note',
+  ),
+  Certification(
+    'cert.scholarship.title',
+    'cert.scholarship.issuer',
+    'cert.scholarship.note',
+  ),
+];

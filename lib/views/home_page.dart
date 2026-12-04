@@ -3,8 +3,10 @@ import 'package:get/get.dart';
 import 'package:portfolio_flutter/controllers/home_controller.dart';
 import 'package:portfolio_flutter/controllers/settings_controller.dart';
 import 'package:portfolio_flutter/sections/about_section.dart';
+import 'package:portfolio_flutter/sections/academic_section.dart';
+import 'package:portfolio_flutter/sections/case_studies_section.dart';
+import 'package:portfolio_flutter/sections/certifications_section.dart';
 import 'package:portfolio_flutter/sections/contact_section.dart';
-import 'package:portfolio_flutter/sections/education_section.dart';
 import 'package:portfolio_flutter/sections/header.dart';
 import 'package:portfolio_flutter/sections/home_section.dart';
 import 'package:portfolio_flutter/sections/projects_section.dart';
@@ -32,13 +34,15 @@ class PortfolioHomePage extends GetView<HomeController> {
                     HomeSection(
                       key: home.sectionKeys[0],
                       onViewWork: () => home.scrollTo(3),
-                      onContactMe: () => home.scrollTo(5),
+                      onContactMe: () => home.scrollTo(7),
                     ),
                     AboutSection(key: home.sectionKeys[1]),
                     SkillsSection(key: home.sectionKeys[2]),
                     ProjectsSection(key: home.sectionKeys[3]),
-                    EducationSection(key: home.sectionKeys[4]),
-                    ContactSection(key: home.sectionKeys[5]),
+                    AcademicSection(key: home.sectionKeys[4]),
+                    CaseStudiesSection(key: home.sectionKeys[5]),
+                    CertificationsSection(key: home.sectionKeys[6]),
+                    ContactSection(key: home.sectionKeys[7]),
                     const _Footer(),
                   ],
                 ),

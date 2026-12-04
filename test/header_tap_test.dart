@@ -69,13 +69,13 @@ void main() {
     await pumpPortfolio(tester, size: const Size(1280, 900));
     final settings = SettingsController.to;
     final before = settings.locale.value;
-    expect(find.text('Who I Am'), findsWidgets);
+    expect(find.text('About Me'), findsWidgets);
     await tester.tap(find.text('KH'));
     await tester.pump(const Duration(milliseconds: 300));
     expect(settings.locale.value,
         before == AppLocale.en ? AppLocale.km : AppLocale.en);
-    expect(find.text('Who I Am'), findsNothing);
-    expect(find.text('ប្រវត្តិរូបសង្ខេប'), findsWidgets);
+    expect(find.text('About Me'), findsNothing);
+    expect(find.text('អំពីខ្ញុំ'), findsWidgets);
     await tester.pumpWidget(const SizedBox());
   });
   testWidgets('header contact nav scrolls to bottom', (tester) async {
@@ -93,7 +93,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
     }
     expect(home.scroll.offset, greaterThan(0));
-    final context = home.sectionKeys[5].currentContext;
+    final context = home.sectionKeys[7].currentContext;
     final ro = context?.findRenderObject();
     final contactTop = ro is RenderBox ? ro.localToGlobal(Offset.zero).dy : null;
     expect(contactTop, lessThan(540));
@@ -113,7 +113,7 @@ void main() {
     for (var i = 0; i < 24; i++) {
       await tester.pump(const Duration(milliseconds: 100));
     }
-    final context = home.sectionKeys[5].currentContext;
+    final context = home.sectionKeys[7].currentContext;
     final ro = context?.findRenderObject();
     final contactTop = ro is RenderBox ? ro.localToGlobal(Offset.zero).dy : null;
     expect(contactTop, lessThan(540));

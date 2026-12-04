@@ -4,7 +4,7 @@ import 'package:get/get.dart';
 class HomeController extends GetxController {
   static HomeController get to => Get.find();
 
-  static const sectionCount = 6;
+  static const sectionCount = 8;
   static const double headerBottom = 90;
 
   final ScrollController scroll = ScrollController();
@@ -14,6 +14,8 @@ class HomeController extends GetxController {
       List.generate(sectionCount, (_) => GlobalKey());
 
   bool get isDesktop => Get.width > 995;
+
+  bool get showDesktopNav => Get.width > 1240;
 
   @override
   void onInit() {

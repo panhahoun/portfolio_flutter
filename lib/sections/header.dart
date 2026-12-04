@@ -13,8 +13,10 @@ const _navSections = [
   ('nav.about', 1),
   ('nav.skills', 2),
   ('nav.projects', 3),
-  ('nav.education', 4),
-  ('nav.contact', 5),
+  ('nav.academic', 4),
+  ('nav.caseStudies', 5),
+  ('nav.certifications', 6),
+  ('nav.contact', 7),
 ];
 
 class Header extends StatefulWidget {
@@ -68,7 +70,7 @@ class _HeaderState extends State<Header> {
                 _HeaderRow(menuOpen: _menuOpen, onToggle: () {
                   setState(() => _menuOpen = !_menuOpen);
                 }, onGo: _go),
-                if (!home.isDesktop) ...[
+                if (!home.showDesktopNav) ...[
                   AnimatedSize(
                     duration: const Duration(milliseconds: 250),
                     curve: Curves.easeOut,
@@ -101,23 +103,28 @@ class _HeaderRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final home = HomeController.to;
     final settings = SettingsController.to;
-    final isDesktop = home.isDesktop;
+    final showDesktopNav = home.showDesktopNav;
 
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
         _Logo(onTap: () => onGo(0)),
-        if (isDesktop)
-          Obx(
-            () => Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                for (final (key, index) in _navSections) _NavLink(
-                  label: settings.t(key),
-                  active: index == home.activeIndex.value,
-                  onTap: () => onGo(index),
+        if (showDesktopNav)
+          Flexible(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Obx(
+                () => Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    for (final (key, index) in _navSections) _NavLink(
+                      label: settings.t(key),
+                      active: index == home.activeIndex.value,
+                      onTap: () => onGo(index),
+                    ),
+                  ],
                 ),
-              ],
+              ),
             ),
           ),
         Obx(() {
@@ -138,7 +145,7 @@ class _HeaderRow extends StatelessWidget {
                     : FontAwesomeIcons.moon,
                 onTap: current.toggleTheme,
               ),
-              if (!isDesktop) ...[
+              if (!showDesktopNav) ...[
                 const SizedBox(width: 10),
                 _CircleIcon(
                   tooltip: 'Menu',
@@ -211,14 +218,14 @@ class _NavLink extends StatelessWidget {
         return GestureDetector(
           onTap: onTap,
           child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
                   label,
                   style: TextStyle(
-                    fontSize: 16,
+                    fontSize: 14.5,
                     fontWeight: FontWeight.w500,
                     color: active || hovering ? kAccent : colors.text,
                   ),

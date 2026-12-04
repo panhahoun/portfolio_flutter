@@ -6,7 +6,7 @@ import 'package:portfolio_flutter/widgets.dart';
 
 const _infoItems = [
   (key: 'info.location', icon: FontAwesomeIcons.mapLocationDot, val: 'info.locationVal'),
-  (key: 'info.focus', icon: FontAwesomeIcons.code, val: 'info.focusVal'),
+  (key: 'info.focus', icon: FontAwesomeIcons.briefcase, val: 'info.focusVal'),
   (key: 'info.education', icon: FontAwesomeIcons.graduationCap, val: 'info.educationVal'),
   (key: 'info.email', icon: FontAwesomeIcons.solidEnvelope, val: 'info.emailVal'),
 ];
@@ -53,6 +53,7 @@ class AboutSection extends StatelessWidget {
       settings.t('about.p1'),
       settings.t('about.p2'),
       settings.t('about.p3'),
+      settings.t('about.p4'),
     ];
 
     final textStyle = poppins(size: 16, height: 1.8)

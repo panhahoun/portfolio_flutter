@@ -26,7 +26,8 @@ class _PortfolioAppState extends State<PortfolioApp> {
       final settings = SettingsController.to;
       settings.code;
       return GetMaterialApp(
-        title: 'Houn Panha — Flutter Developer',
+        title:
+            'Houn Panha — Software Developer & Informatics Economics Graduate',
         debugShowCheckedModeBanner: false,
         theme: buildTheme(Brightness.light),
         darkTheme: buildTheme(Brightness.dark),
