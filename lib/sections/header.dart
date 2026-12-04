@@ -104,11 +104,23 @@ class _HeaderRow extends StatelessWidget {
     final home = HomeController.to;
     final settings = SettingsController.to;
     final showDesktopNav = home.showDesktopNav;
+    final compact = MediaQuery.sizeOf(context).width < 420;
+    final gap = compact ? 6.0 : 10.0;
+    final logo = _Logo(onTap: () => onGo(0), size: compact ? 22 : 30);
 
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        _Logo(onTap: () => onGo(0)),
+        if (showDesktopNav)
+          logo
+        else
+          Flexible(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: logo,
+            ),
+          ),
         if (showDesktopNav)
           Flexible(
             child: FittedBox(
@@ -135,21 +147,24 @@ class _HeaderRow extends StatelessWidget {
               _CircleIcon(
                 tooltip: current.langToggleLabel,
                 label: current.langToggleLabel,
+                size: compact ? 36 : 42,
                 onTap: current.toggleLocale,
               ),
-              const SizedBox(width: 10),
+              SizedBox(width: gap),
               _CircleIcon(
                 tooltip: current.isDark.value ? 'Light mode' : 'Dark mode',
                 icon: current.isDark.value
                     ? FontAwesomeIcons.sun
                     : FontAwesomeIcons.moon,
+                size: compact ? 36 : 42,
                 onTap: current.toggleTheme,
               ),
               if (!showDesktopNav) ...[
-                const SizedBox(width: 10),
+                SizedBox(width: gap),
                 _CircleIcon(
                   tooltip: 'Menu',
                   icon: FontAwesomeIcons.bars,
+                  size: compact ? 36 : 42,
                   defaultColor: menuOpen ? Colors.white : null,
                   filled: menuOpen,
                   onTap: onToggle,
@@ -164,8 +179,9 @@ class _HeaderRow extends StatelessWidget {
 }
 
 class _Logo extends StatelessWidget {
-  const _Logo({required this.onTap});
+  const _Logo({required this.onTap, this.size = 30});
   final VoidCallback onTap;
+  final double size;
 
   @override
   Widget build(BuildContext context) {
@@ -183,11 +199,11 @@ class _Logo extends StatelessWidget {
               TextSpan(children: [
                 TextSpan(
                   text: 'Panha',
-                  style: poppins(size: 30, weight: FontWeight.w800),
+                  style: poppins(size: size, weight: FontWeight.w800),
                 ),
                 TextSpan(
                   text: '.',
-                  style: poppins(size: 30, weight: FontWeight.w800)
+                  style: poppins(size: size, weight: FontWeight.w800)
                       .copyWith(color: colors.text),
                 ),
               ]),
@@ -257,6 +273,7 @@ class _CircleIcon extends StatelessWidget {
     this.label,
     this.filled = false,
     this.defaultColor,
+    this.size = 42,
   });
 
   final VoidCallback onTap;
@@ -265,6 +282,7 @@ class _CircleIcon extends StatelessWidget {
   final String? label;
   final bool filled;
   final Color? defaultColor;
+  final double size;
 
   @override
   Widget build(BuildContext context) {
@@ -278,8 +296,8 @@ class _CircleIcon extends StatelessWidget {
           final filledState = filled || hovering;
           return AnimatedContainer(
             duration: const Duration(milliseconds: 250),
-            width: 42,
-            height: 42,
+            width: size,
+            height: size,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               color: filledState ? kAccent : Colors.transparent,
@@ -292,7 +310,7 @@ class _CircleIcon extends StatelessWidget {
             child: icon != null
                 ? FaIcon(
                     icon,
-                    size: 17,
+                    size: size * 0.4,
                     color: filledState
                         ? Colors.white
                         : (defaultColor ?? colors.text),
@@ -300,7 +318,7 @@ class _CircleIcon extends StatelessWidget {
                 : Text(
                     label ?? '',
                     style: TextStyle(
-                      fontSize: 13,
+                      fontSize: size * 0.31,
                       fontWeight: FontWeight.w700,
                       letterSpacing: 0.5,
                       color: filledState
