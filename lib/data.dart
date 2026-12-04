@@ -241,10 +241,7 @@ const List<CourseYear> kCourseYears = [
     '.NET Programming 1 & 2',
     'Mobile Programming 1 & 2',
     'E-Commerce',
-    // 'Data Analysis with Applications',
-    // 'Cambodia Securities Market',
     'Research Methodology',
-    // 'Internship',
   ]),
 ];
 
