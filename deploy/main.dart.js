@@ -66684,7 +66684,7 @@ p=t.p
 return A.cD(A.c([new A.yR(!1,o),B.Mn,B.wQ,B.iU,A.cS(A.nO(B.dR,A.c([new A.n6(r,this.c,!0,o),new A.n6((q==null?$.an=B.x:q).bB(o,s).b6("hero.btnContact"),this.d,!1,o)],p),B.ca,12,26)),B.dL,new A.yQ(!1,o),B.Mq,B.TR],p),B.O,B.eO,B.L)}}
 A.zw.prototype={
 I(a){var s=null,r=B.o.bp(0.35),q=this.c,p=q+26,o=q*4/3,n=A.afs(0,new A.HG(B.o.bp(0.7),p,s)),m=A.c([new A.c8(0,B.a1,r,B.h,40)],t.V)
-return A.cS(A.x8(A.nD(B.bC,A.c([n,A.a10(13,A.x8(A.Ss(A.CY(A.RY(A.aj_("assets/images/portrait.JPG",new A.aam(),B.jr),B.cj,new A.Dy()),s,s,B.B7,B.U),new A.bR(s,s,s,s,m,s,B.bF),B.eo),o,q),s,s,13,13,13,s)],t.p),B.ab,B.cD),o+26,p))}}
+return A.cS(A.x8(A.nD(B.bC,A.c([n,A.a10(13,A.x8(A.Ss(A.CY(A.RY(A.aj_("assets/images/IMG_4435.PNG",new A.aam(),B.jr),B.cj,new A.Dy()),s,s,B.B7,B.U),new A.bR(s,s,s,s,m,s,B.bF),B.eo),o,q),s,s,13,13,13,s)],t.p),B.ab,B.cD),o+26,p))}}
 A.aam.prototype={
 $3(a,b,c){return A.aj_("assets/images/portrait_fallback.png",null,B.jr)},
 $S:423}

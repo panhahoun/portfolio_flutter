@@ -331,7 +331,7 @@ class _Portrait extends StatelessWidget {
   Widget build(BuildContext context) {
     final glow = kAccentGlow();
     const fallback = 'assets/images/portrait_fallback.png';
-    const photo = 'assets/images/portrait.JPG';
+    const photo = 'assets/images/IMG_4435.PNG';
 
     return RevealOnScroll(
       child: SizedBox(
