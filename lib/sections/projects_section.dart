@@ -83,8 +83,8 @@ class _ProjectCard extends StatelessWidget {
             boxShadow: hovering
                 ? [
                     BoxShadow(
-                      color: Colors.black.withValues(alpha: 0.08),
-                      blurRadius: 32,
+                      color: kAccentGlow(),
+                      blurRadius: 44,
                       offset: const Offset(0, 14),
                     ),
                   ]
